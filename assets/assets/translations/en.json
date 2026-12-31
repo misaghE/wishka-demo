@@ -1,0 +1,126 @@
+{
+  "app_name": "Vishka",
+
+  "common": {
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "retry": "Try Again",
+    "save": "Save Changes",
+    "next": "Next",
+    "loading": "Loading...",
+    "error_network": "Could not connect to server. Check your internet connection.",
+    "coming_soon": "Coming Soon..."
+  },
+
+  "auth": {
+    "enter_phone": "Please enter your mobile number.",
+    "phone_hint": "Phone number",
+    "phone_format": "Format: 09XXXXXXXX",
+    "phone_required": "Please enter your mobile number",
+    "phone_invalid": "Invalid mobile number",
+    "get_code": "Get Code",
+    "terms": "By signing in to Vishka you agree to our ",
+    "terms_link": "Terms and Conditions",
+    "terms_suffix": ".",
+    "otp_sent_to": "Enter the 6-digit code sent to the number below.",
+    "resend_code": "Resend Code",
+    "resend_countdown": "Resend code in {time}",
+    "code_resent": "New code sent."
+  },
+
+  "profile_setup": {
+    "personal_info": "Personal Info",
+    "personal_info_subtitle": "Introduce yourself to others!",
+    "first_name": "First Name",
+    "first_name_required": "First name is required",
+    "last_name": "Last Name",
+    "last_name_required": "Last name is required",
+    "username": "Username",
+    "username_required": "Username is required",
+    "username_short": "At least 3 characters",
+    "username_invalid": "Only letters, numbers, _ and . are allowed",
+    "birth_gender": "Birthday & Gender",
+    "birth_gender_subtitle": "For better gift suggestions",
+    "gender": "Gender",
+    "gender_female": "Female",
+    "gender_male": "Male",
+    "gender_other": "Other",
+    "gender_required": "Please select your gender",
+    "birth_date": "Birth Date",
+    "birth_date_hint": "DD / MM / YYYY",
+    "birth_date_required": "Birth date is required",
+    "birth_date_invalid": "Format: DD/MM/YYYY",
+    "birth_date_future": "Birth date cannot be in the future",
+    "birth_date_age_invalid": "Invalid age",
+    "birthday_reminder": "We'll notify your friends 3 days before your birthday"
+  },
+
+  "home": {
+    "greeting": "Good day, {name} 💜",
+    "upcoming_occasions": "Upcoming Occasions",
+    "calendar": "Calendar",
+    "my_wishlists": "My Lists",
+    "manage_wishlists": "Manage active lists",
+    "friends": "Friends",
+    "spark": "Spark",
+    "see_all": "See All",
+    "no_occasions": "No occasions added",
+    "nav_home": "Home",
+    "nav_wishes": "Wishes",
+    "nav_spark": "Spark",
+    "nav_friends": "Friends"
+  },
+
+  "occasions": {
+    "today": "Today!",
+    "tomorrow": "Tomorrow",
+    "days_remaining": "{count} days left"
+  },
+
+  "notifications": {
+    "title": "Notifications",
+    "empty": "No notifications"
+  },
+
+  "profile": {
+    "edit": "Edit",
+    "edit_profile": "Edit Profile",
+    "edit_photo": "Edit Photo",
+    "display_name": "Display Name",
+    "bio": "Bio",
+    "bio_hint": "A few words about yourself...",
+    "wish_mode": "Wish Mode",
+    "wish_mode_subtitle": "Professional earning tools",
+    "settings": "Settings",
+    "friends_count": "Friends",
+    "wishlists_count": "Wishlists",
+    "gifts_count": "Wishes",
+    "my_wishlists": "My Wish Lists",
+    "manage_active": "Manage {count} active lists",
+    "gift_history": "Gift History",
+    "invite_friends": "Invite Friends",
+    "invite_reward": "Reward: Premium Account",
+    "logout": "Sign Out",
+    "logout_confirm_title": "Sign Out",
+    "logout_confirm_body": "Are you sure you want to sign out?",
+    "logging_out": "Signing out..."
+  },
+
+  "privacy": {
+    "title": "Privacy & Security",
+    "section_security": "Account Security",
+    "change_password": "Change Password",
+    "active_devices": "Manage Active Devices",
+    "section_privacy": "Privacy",
+    "private_account": "Private / Public Account",
+    "hide_collections": "Show / Hide Collections",
+    "blocked_users": "Blocked Users",
+    "online_status": "Online Status Visibility",
+    "section_data": "Data & Permissions",
+    "my_data": "My Data",
+    "delete_account": "Delete Account",
+    "delete_confirm_title": "Delete Account",
+    "delete_confirm_body": "This action is irreversible. All your data, wish lists and friends will be deleted.",
+    "delete_confirm_btn": "Delete Account"
+  }
+}

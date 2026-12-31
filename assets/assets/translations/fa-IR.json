@@ -1,0 +1,126 @@
+{
+  "app_name": "ویشکا",
+
+  "common": {
+    "confirm": "تایید",
+    "cancel": "انصراف",
+    "retry": "تلاش مجدد",
+    "save": "ذخیره تغییرات",
+    "next": "بعدی",
+    "loading": "در حال بارگذاری...",
+    "error_network": "اتصال به سرور برقرار نشد. اینترنت خود را بررسی کنید.",
+    "coming_soon": "به زودی..."
+  },
+
+  "auth": {
+    "enter_phone": "لطفا شماره موبایل خود را وارد کنید.",
+    "phone_hint": "شماره تلفن",
+    "phone_format": "۰۹XXXXXXXX :فرمت صحیح",
+    "phone_required": "شماره موبایل را وارد کنید",
+    "phone_invalid": "شماره موبایل معتبر نیست",
+    "get_code": "دریافت کد",
+    "terms": "ورود به ویشکا به منزله ",
+    "terms_link": "پذیرش قوانین و مقررات",
+    "terms_suffix": " می‌باشد.",
+    "otp_sent_to": "کد ۶ رقمی ارسال شده به شماره زیر را وارد کنید.",
+    "resend_code": "ارسال مجدد کد",
+    "resend_countdown": "ارسال مجدد کد  {time}",
+    "code_resent": "کد جدید ارسال شد."
+  },
+
+  "profile_setup": {
+    "personal_info": "اطلاعات شخصی",
+    "personal_info_subtitle": "خودت رو به بقیه معرفی کن!",
+    "first_name": "نام",
+    "first_name_required": "نام الزامی است",
+    "last_name": "نام خانوادگی",
+    "last_name_required": "نام خانوادگی الزامی است",
+    "username": "نام کاربری",
+    "username_required": "نام کاربری الزامی است",
+    "username_short": "حداقل ۳ کاراکتر",
+    "username_invalid": "فقط حروف انگلیسی، اعداد، _ و . مجاز است",
+    "birth_gender": "تاریخ تولد و جنسیت",
+    "birth_gender_subtitle": "برای پیشنهاد کادوی بهتر",
+    "gender": "جنسیت",
+    "gender_female": "خانم",
+    "gender_male": "آقا",
+    "gender_other": "سایر",
+    "gender_required": "لطفاً جنسیت را انتخاب کنید",
+    "birth_date": "تاریخ تولد",
+    "birth_date_hint": "روز/ ماه/ سال",
+    "birth_date_required": "تاریخ تولد الزامی است",
+    "birth_date_invalid": "فرمت صحیح: روز/ماه/سال",
+    "birth_date_future": "تاریخ تولد نمی‌تواند در آینده باشد",
+    "birth_date_age_invalid": "سن وارد شده معتبر نیست",
+    "birthday_reminder": "ما ۳ روز قبل از تولدت به دوستات خبر میدیم"
+  },
+
+  "home": {
+    "greeting": "روز بخیر، {name} 💜",
+    "upcoming_occasions": "مناسبت‌های نزدیک",
+    "calendar": "تقویم",
+    "my_wishlists": "لیست‌های من",
+    "manage_wishlists": "مدیریت لیست فعال",
+    "friends": "دوستان",
+    "spark": "جرقه",
+    "see_all": "مشاهده همه",
+    "no_occasions": "مناسبتی ثبت نشده",
+    "nav_home": "خانه",
+    "nav_wishes": "آرزوها",
+    "nav_spark": "جرقه",
+    "nav_friends": "دوستان"
+  },
+
+  "occasions": {
+    "today": "امروز!",
+    "tomorrow": "فردا",
+    "days_remaining": "{count} روز مانده"
+  },
+
+  "notifications": {
+    "title": "اعلان‌ها",
+    "empty": "اعلانی وجود ندارد"
+  },
+
+  "profile": {
+    "edit": "ویرایش",
+    "edit_profile": "ویرایش پروفایل",
+    "edit_photo": "ویرایش عکس",
+    "display_name": "نام نمایشی",
+    "bio": "بیوگرافی",
+    "bio_hint": "چند کلمه درباره خودت...",
+    "wish_mode": "حالت آرزوساز",
+    "wish_mode_subtitle": "ابزارهای حرفه‌ای کسب درآمد",
+    "settings": "تنظیمات",
+    "friends_count": "دوستان",
+    "wishlists_count": "لیست آرزو",
+    "gifts_count": "آرزوها",
+    "my_wishlists": "لیست‌های آرزوی من",
+    "manage_active": "مدیریت {count} لیست فعال",
+    "gift_history": "تاریخچه کادوها",
+    "invite_friends": "دعوت از دوستان",
+    "invite_reward": "جایزه: اکانت پرمیوم",
+    "logout": "خروج از حساب",
+    "logout_confirm_title": "خروج از حساب",
+    "logout_confirm_body": "آیا مطمئن هستید که می‌خواهید از حساب خود خارج شوید؟",
+    "logging_out": "در حال خروج..."
+  },
+
+  "privacy": {
+    "title": "حریم خصوصی و امنیت",
+    "section_security": "امنیت حساب",
+    "change_password": "تغییر رمز عبور",
+    "active_devices": "مدیریت دستگاه‌های فعال",
+    "section_privacy": "حریم خصوصی",
+    "private_account": "حساب خصوصی/عمومی",
+    "hide_collections": "مشاهده/هاید کالکشن‌ها",
+    "blocked_users": "بلاک شدگان",
+    "online_status": "کنترل نمایش آنلاین بودن",
+    "section_data": "داده‌ها و مجوزها",
+    "my_data": "اطلاعات من",
+    "delete_account": "حذف حساب کاربری",
+    "delete_confirm_title": "حذف حساب کاربری",
+    "delete_confirm_body": "این عملیات غیرقابل بازگشت است. تمام اطلاعات، لیست‌های آرزو و دوستان شما حذف خواهند شد.",
+    "delete_confirm_btn": "حذف حساب"
+  }
+}
